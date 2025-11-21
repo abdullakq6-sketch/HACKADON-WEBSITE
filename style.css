@@ -90,4 +90,20 @@
     padding: 18px 0;
     color: #aaa;
     text-align: center;
+
 }
+   @media (max-width: 992px) {
+  #audi {
+    margin-left: 0 !important; 
+     max-width: 100%; 
+  }
+} 
+html, body {
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+} 
